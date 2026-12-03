@@ -109,17 +109,6 @@ streamlit run app.py
 
 ---
 
-### 🚀 צעד אחרון: העלאת הכול ל-GitHub
-
-כדי שהקובץ וצילומי המסך יעלו בצורה מושלמת, הריצי בטרמינל שלך את הפקודות הבאות:
-
-```bash
-# 1. הוספת קובץ ה-README ותיקיית צילומי המסך
-git add README.md assets/
-
-# 2. ביצוע קומיט מסודר
-git commit -m "docs: add detailed README with screenshots and local setup instructions"
-
-# 3. דחיפה ל-GitHub
-git push
-```
+## 💡 מה למדתי
+- Human-in-the-loop דורש לשמור את מצב הסוכן: `MemorySaver` מאפשר לעצור לפני הסיכום, לחכות לאישור המקורות ולהמשיך מאותה נקודה.
+- סיכום שמבוסס רק על מקורות שהמשתמש אישר אמין יותר מסיכום על כל מה שהחיפוש החזיר.

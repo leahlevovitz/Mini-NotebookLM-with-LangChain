@@ -51,7 +51,6 @@
 git clone https://github.com/YOUR_USERNAME/notebooklm-agent-clone.git
 cd notebooklm-agent-clone
 
-
 ### 2. יצירת סביבה וירטואלית והפעלתה (Virtual Environment)
 ```bash
 # יצירת הסביבה
@@ -109,6 +108,3 @@ streamlit run app.py
 
 ---
 
-## 💡 מה למדתי
-- Human-in-the-loop דורש לשמור את מצב הסוכן: `MemorySaver` מאפשר לעצור לפני הסיכום, לחכות לאישור המקורות ולהמשיך מאותה נקודה.
-- סיכום שמבוסס רק על מקורות שהמשתמש אישר אמין יותר מסיכום על כל מה שהחיפוש החזיר.
